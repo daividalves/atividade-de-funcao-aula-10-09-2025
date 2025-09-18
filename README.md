@@ -42,7 +42,7 @@ Para rodar cada função, você pode usar um ambiente de execução JavaScript c
 
 2.  Navegue até o diretório do projeto.
     ```bash
-    cd nome-do-seu-repositorio
+    cd atividade-de-funcao-aula-10-09-2025
     ```
 
 3.  Execute cada arquivo individualmente:
