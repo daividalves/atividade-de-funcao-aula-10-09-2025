@@ -37,7 +37,7 @@ Para rodar cada função, você pode usar um ambiente de execução JavaScript c
 
 1.  Clone este repositório para o seu computador.
     ```bash
-    git clone [COLOQUE_AQUI_O_LINK_DO_SEU_REPOSITORIO]
+    git clone https://github.com/daividalves/atividade-de-funcao-aula-10-09-2025.git
     ```
 
 2.  Navegue até o diretório do projeto.
